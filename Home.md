@@ -4,6 +4,6 @@ Data for the Dwellingly commmunications project is stored in Firestore, and is a
 
 In this Wiki
 
-* [Database_Structure](Database Stucture)
+* [Database-structure](Database Stucture)
 * API endpoints
 * Issues to consider
